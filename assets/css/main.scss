@@ -39,3 +39,9 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+@import "personal";
+
+/* Keep section headings visible beneath the fixed navigation. */
+.page__content h2[id] {
+  scroll-margin-top: 90px;
+}

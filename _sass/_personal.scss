@@ -1,0 +1,133 @@
+/* A quiet, lightly tinted surface for the single-page academic homepage. */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/inter-variable.ttf") format("truetype");
+}
+
+body {
+  color: #3f4b59;
+  background-color: #fbfdff;
+  background-image:
+    radial-gradient(ellipse at 3% 8%, rgba(170, 211, 244, 0.22), transparent 44%),
+    radial-gradient(ellipse at 97% 24%, rgba(189, 224, 244, 0.2), transparent 42%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(240, 248, 255, 0.5));
+  background-attachment: fixed;
+}
+
+.masthead {
+  background: rgba(255, 255, 255, 0.82);
+  border-bottom-color: rgba(97, 147, 181, 0.12);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+
+.greedy-nav {
+  background: transparent;
+
+  a {
+    color: #5b6c7d;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+  }
+  a:hover { color: #397aa8; }
+
+  .visible-links a:before {
+    height: 2px;
+    background: #a3cde9;
+  }
+
+  button { background: #6b9cbe; }
+
+  .hidden-links {
+    background: rgba(255, 255, 255, 0.97);
+    border-color: #deebf4;
+    box-shadow: 0 8px 24px rgba(48, 93, 128, 0.07);
+  }
+}
+
+.page__content {
+  line-height: 1.75;
+
+  h2 {
+    position: relative;
+    padding-bottom: 0.6em;
+    margin-bottom: 1em;
+    color: #293e50;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    border-bottom-color: rgba(97, 151, 191, 0.15);
+  }
+
+  h2:after {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 36px;
+    height: 2px;
+    background: #9bc8e7;
+  }
+
+  a, a:visited {
+    color: #3b779f;
+    text-decoration-color: rgba(72, 135, 178, 0.3);
+    text-underline-offset: 3px;
+  }
+
+  a:hover { color: #245d85; }
+  li::marker { color: #92bbd7; }
+  b, strong { font-weight: 600; }
+}
+
+.sidebar .author__name {
+  color: #293e50;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1em;
+  font-weight: 400;
+}
+
+.masthead__menu-item--lg a {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+.author__bio { color: #738494; }
+.author__urls { color: #687c8c; }
+.author__urls a:hover { color: #3b779f; }
+
+@media screen and (min-width: 1024px) {
+  .author__urls-wrapper {
+    margin-top: 6px;
+
+    &::before {
+      content: "";
+      display: block;
+      width: 150px;
+      max-width: 100%;
+      margin-bottom: 16px;
+      border-top: 1px solid rgba(97, 151, 191, 0.25);
+    }
+  }
+}
+
+.author__avatar img {
+  background: transparent;
+  box-shadow: none;
+}
+
+.page__footer {
+  color: #758b9a;
+  background: rgba(240, 248, 254, 0.68);
+  border-top-color: rgba(97, 151, 191, 0.12);
+}
+
+@media print {
+  body, .masthead, .page__footer {
+    background: #fff;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
