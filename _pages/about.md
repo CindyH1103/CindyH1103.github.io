@@ -59,7 +59,7 @@ I am advised by <a href="https://yimingyang2026.github.io/">Prof. Yiming Yang</a
 <h2 id="awards" style="margin-top: 1px">Award and Scholarship</h2>
 * <p style="margin: 0; font-size: 0.9em;">Chinese National Scholoarship (Top 1%) </p>
 * <p style="margin: 0; margin-top: 0px; font-size: 0.9em;">SJTU Merit Scholarship (Top 1%) </p>
-* <p style="margin: 0; margin-top: 0px; font-size: 0.9em;">Chinese Mathematics Competition (non-mathematics profession), First Prize</p>
+* <p style="margin: 0; margin-top: 0px; font-size: 0.9em;">Outstanding Graduate, Shanghai Jiao Tong University</p>
 
 <section aria-labelledby="misc">
     <h2 id="misc" style="margin-top: 1px">Misc</h2>
