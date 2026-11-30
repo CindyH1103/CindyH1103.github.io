@@ -34,11 +34,6 @@ body {
   }
   a:hover { color: #397aa8; }
 
-  a:focus {
-    outline: 2px solid rgba(117, 177, 214, 0.55);
-    outline-offset: 3px;
-  }
-
   .visible-links a:before {
     height: 2px;
     background: #a3cde9;
