@@ -34,6 +34,12 @@ body {
   }
   a:hover { color: #397aa8; }
 
+  a:focus,
+  button:focus {
+    outline: none !important;
+    box-shadow: none;
+  }
+
   .visible-links a:before {
     height: 2px;
     background: #a3cde9;
