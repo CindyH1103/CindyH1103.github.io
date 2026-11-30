@@ -6,7 +6,7 @@ author_profile: true
 <h2 id="about" style="margin-top: 1px">About me</h2>
 
 <p style="font-size: 0.9em;">
-Hi! I am Yixin Huang, a master's student in Machine Learning at Carnegie Mellon University. My research interests lie in diffusion and flow matching models, with a particular focus on their applications to combinatorial optimization.
+Hi Hi! I am Yixin Huang, a master's student in Machine Learning at Carnegie Mellon University. My research interests lie in diffusion and flow matching models, with a particular focus on their applications to combinatorial optimization.
 </p>
 
 <p style="font-size: 0.9em;">
